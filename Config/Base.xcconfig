@@ -1,0 +1,7 @@
+// Base build configuration shared by Debug and Release builds.
+// Copy Config/Secrets.xcconfig.example to Config/Secrets.xcconfig for local overrides.
+
+GITHUB_TOKEN =
+GITHUB_API_BASE_URL =
+
+#include? "Secrets.xcconfig"
